@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "issueKey": "KAFKA-12345",
+    "issueId": "12345",
+    "project": "KAFKA",
+    "projectName": "Kafka",
+    "issueType": "Bug",
+    "status": "Resolved",
+    "priority": "Major",
+    "resolution": "Fixed",
+    "reporter": "John Doe",
+    "assignee": "Jane Smith",
+    "created": "2025-01-01T10:00:00.000Z",
+    "updated": "2025-01-15T14:30:00.000Z",
+    "resolved": "2025-01-15T14:30:00.000Z",
+    "labels": ["performance", "bug"],
+    "components": ["core", "streams"],
+    "versions": ["3.0.0"],
+    "fixVersions": ["3.1.0"]
+  },
+  "content": {
+    "description": "The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+    "comments": [
+      {
+        "id": "123",
+        "author": "John Doe",
+        "body": "I've noticed this happens specifically when the batch size is set to default values. Increasing the batch size seems to help.",
+        "created": "2025-01-02T10:00:00.000Z",
+        "updated": "2025-01-02T10:00:00.000Z"
+      },
+      {
+        "id": "124",
+        "author": "Jane Smith",
+        "body": "Fixed in PR #789. The issue was related to inefficient memory allocation in the buffer pool.",
+        "created": "2025-01-10T15:30:00.000Z",
+        "updated": "2025-01-10T15:30:00.000Z"
+      }
+    ]
+  },
+  "derived_tasks": [
+    {
+      "task_type": "summarization",
+      "instruction": "Summarize the following Jira issue:",
+      "input": "Title: KAFKA-12345\nDescription: The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+      "context": {
+        "issueType": "Bug",
+        "status": "Resolved",
+        "priority": "Major"
+      }
+    },
+    {
+      "task_type": "classification",
+      "instruction": "Classify the type and priority of this issue:",
+      "input": "The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+      "output": {
+        "type": "Bug",
+        "priority": "Major",
+        "labels": ["performance", "bug"]
+      }
+    },
+    {
+      "task_type": "question_answering",
+      "instruction": "Based on the issue discussion, answer questions about the problem:",
+      "context": "The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+      "discussion": "John Doe: I've noticed this happens specifically when the batch size is set to default values. Increasing the batch size seems to help.\n\nJane Smith: Fixed in PR #789. The issue was related to inefficient memory allocation in the buffer pool."
+    },
+    {
+      "task_type": "status_prediction",
+      "instruction": "Predict the resolution status based on the issue description:",
+      "input": "The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+      "output": {
+        "status": "Resolved",
+        "resolution": "Fixed"
+      }
+    },
+    {
+      "task_type": "component_identification",
+      "instruction": "Identify the components affected by this issue:",
+      "input": "The Kafka consumer is experiencing significant lag when processing messages from topics with high throughput. The lag increases over time and eventually causes the consumer to fall behind by several minutes.",
+      "output": ["core", "streams"]
+    }
+  ],
+  "raw_url": "https://issues.apache.org/jira/browse/KAFKA-12345",
+  "scraped_at": "2025-11-02T12:00:00.000Z"
+}

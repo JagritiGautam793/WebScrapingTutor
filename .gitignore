@@ -1,0 +1,12 @@
+node_modules/
+.env
+*.log
+data/
+checkpoints/
+output/
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
